@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thendral Organics – Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-name">Thendral Organics</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="cart-summary">
+        Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Wholesome Organic Foods from Local Farms</h1>
+        <p class="hero-tagline">Fresh millets and cold-pressed oils from local farms, delivered across Coimbatore.</p>
+        <a href="#products" class="btn btn-primary">Shop now</a>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <h2>Our Products</h2>
+
+        <div class="controls-bar">
+          <div class="search-group">
+            <label for="search-input">Search products</label>
+            <input type="search" id="search-input" placeholder="Search millets, oils, spices...">
+          </div>
+
+          <div id="filter-buttons" class="filter-buttons">
+            <button type="button" class="filter-btn active">All</button>
+            <button type="button" class="filter-btn">Millets</button>
+            <button type="button" class="filter-btn">Oils</button>
+            <button type="button" class="filter-btn">Spices</button>
+            <button type="button" class="filter-btn">Snacks</button>
+          </div>
+        </div>
+
+        <p id="result-count" class="result-count">Showing 1 of 1 products</p>
+        <p id="status" class="status-message"></p>
+
+        <!-- Sample card for Task 1 layout; replaced dynamically in Task 2 -->
+        <div id="product-grid" class="product-grid">
+          <article class="product-card">
+            <img src="https://placehold.co/300x200?text=P01" alt="Foxtail Millet 1 kg" width="300" height="200">
+            <div class="card-body">
+              <span class="product-category">Millets</span>
+              <h3 class="product-title">Foxtail Millet 1 kg</h3>
+              <p class="product-price">₹120.00</p>
+              <button type="button" class="btn btn-add">Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2>About Thendral Organics</h2>
+        <p>
+          Located in Gandhipuram, Coimbatore, Thendral Organics brings traditional unpolished millets,
+          wood-pressed oils, farm-grown spices, and homemade healthy snacks directly from local farmers to your kitchen.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p>12, Gandhipuram, Coimbatore – 641012</p>
+      <p>WhatsApp: <a href="tel:+919876543210">98765 43210</a></p>
+      <p>&copy; 2026 Thendral Organics</p>
+    </div>
+  </footer>
+</body>
+</html>
