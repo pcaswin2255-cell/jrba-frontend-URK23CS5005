@@ -24,6 +24,31 @@ body {
   background-color: var(--color-cream);
 }
 
+/* AI-assisted (Gemini), checked by me. */
+/* Accessible keyboard focus indicators and skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--color-text);
+  color: var(--color-white);
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #FF8F00;
+  outline-offset: 2px;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -113,6 +138,7 @@ img {
   border: none;
   border-radius: 6px;
   padding: 0.65rem 1.25rem;
+  min-height: 44px;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
@@ -180,7 +206,8 @@ img {
   color: var(--color-text);
   border: 1.5px solid var(--color-green);
   border-radius: 20px;
-  padding: 0.45rem 1rem;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
@@ -280,7 +307,7 @@ img {
 }
 
 .btn-add:disabled {
-  background-color: #757575;
+  background-color: #616161;
   color: var(--color-white);
   cursor: not-allowed;
 }
