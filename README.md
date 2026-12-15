@@ -4,8 +4,8 @@ A responsive, accessible online shopfront for **Thendral Organics** (Coimbatore)
 
 ## Live Site
 
-- GitHub Pages: `https://<your-username>.github.io/jrba-frontend-<RegisterNumber>/`
-- Repository: `https://github.com/<your-username>/jrba-frontend-<RegisterNumber>`
+- GitHub Pages: `https://pcaswin2255-cell.github.io/jrba-frontend-URK23CS5005/`
+- Repository: `https://github.com/pcaswin2255-cell/jrba-frontend-URK23CS5005`
 
 ## How to Run Locally
 
